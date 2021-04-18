@@ -17,16 +17,12 @@ This project is a **community** project. Any kind of collaboration is more than 
 
 ## Status
 
-Currently, the GTK Backend allows to develop applications, but it is still in development. If you want to know in detail the status, navigate to the Status section.
+Currently, the GTK Backend allows to develop applications, but it is still in development. If you want to know in detail the status, navigate to the [Status](https://github.com/jsuarezruiz/maui-linux/wiki/Status) section.
 
 ## Faq
 
-Still with doubts or questions?. Do not worry, we have prepared a complete Faq answering the most common doubts.
-
-## Feedback
-
-Please use GitHub issues for questions, comments, feature requests, or if would like to vote on what others are recommending.
+Still with doubts or questions?. Do not worry, we have prepared a complete [Faq](https://github.com/jsuarezruiz/maui-linux/wiki/Faq) answering the most common doubts.
 
 ## How to Contribute
 
-Are you interesting?. You can contribute!.
+Are you interesting?. [You can contribute](https://github.com/jsuarezruiz/maui-linux/wiki/Contributing)!.
